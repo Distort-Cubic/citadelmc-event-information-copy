@@ -10,4 +10,4 @@
 
 - **Alliances are allowed, but only one team will be crowned the winner.**
 
-[← Event information](event-information.md)
+[← Event information](../event-information.md)
