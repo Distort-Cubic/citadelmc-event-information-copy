@@ -8,4 +8,4 @@
 
 - **Expect fights.**
 
-[← Event information](event-information.md)
+[← Event information](../event-information.md)
