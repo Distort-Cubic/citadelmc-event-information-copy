@@ -8,4 +8,4 @@
 
 - **Build infrastructure, defend your flag, and raid your opponents to gain control of theirs.**
 
-[← Event overview](../event-overview.md)
+[← Event overview](../event-information.md)
