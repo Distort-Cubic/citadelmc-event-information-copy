@@ -14,14 +14,11 @@
 
   <h2>Event Essentials</h2>
 
-  <!-- Outlink: Flags & Winning -->
-  <a href="[FLAGS_AND_WINNING_URL]">Flags &amp; Winning</a>
+  <a href="event-guides/flags-and-winning.md">Flags &amp; Winning</a>
   ·
-  <!-- Outlink: Team Rules -->
-  <a href="[TEAM_RULES_URL]">Team Rules</a>
+  <a href="event-guides/team-rules.md">Team Rules</a>
   ·
-  <!-- Outlink: Cornucopia -->
-  <a href="[CORNUCOPIA_URL]">Cornucopia</a>
+  <a href="event-guides/cornucopia.md">Cornucopia</a>
 
   <p>
     <strong>Preregister with at least five players.</strong>
@@ -33,37 +30,29 @@
   <strong>Build &amp; defend</strong>
   <p>
     Set up your team with
-    <!-- Outlink: NameLayer -->
-    <a href="[NAMELAYER_URL]">NameLayer</a>,
+    <a href="event-guides/namelayer.md">NameLayer</a>,
     protect blocks with
-    <!-- Outlink: Citadel Reinforcements -->
-    <a href="[CITADEL_REINFORCEMENTS_URL]">Citadel Reinforcements</a>,
+    <a href="event-guides/citadel-reinforcements.md">Citadel Reinforcements</a>,
     and secure your claim with
-    <!-- Outlink: Bastions -->
-    <a href="[BASTIONS_URL]">Bastions</a>.
+    <a href="event-guides/bastions.md">Bastions</a>.
   </p>
 
   <strong>Track &amp; fight</strong>
   <p>
     Monitor enemy activity with
-    <!-- Outlink: JukeAlert Snitches -->
-    <a href="[JUKEALERT_SNITCHES_URL]">JukeAlert Snitches</a>
+    <a href="event-guides/jukealert-snitches.md">JukeAlert Snitches</a>
     and
-    <!-- Outlink: Discord Relays -->
-    <a href="[DISCORD_RELAYS_URL]">Discord Relays</a>.
+    <a href="event-guides/discord-relays.md">Discord Relays</a>.
     Capture opponents using
-    <!-- Outlink: Exile Pearls -->
-    <a href="[EXILE_PEARLS_URL]">Exile Pearls</a>.
+    <a href="event-guides/exile-pearls.md">Exile Pearls</a>.
   </p>
 
   <strong>Gather &amp; craft</strong>
   <p>
     Find resources with
-    <!-- Outlink: Hidden Ore -->
-    <a href="[HIDDEN_ORE_URL]">Hidden Ore</a>
+    <a href="event-guides/hidden-ore.md">Hidden Ore</a>
     and make event items through
-    <!-- Outlink: Custom Crafting -->
-    <a href="[CUSTOM_CRAFTING_URL]">Custom Crafting</a>.
+    <a href="event-guides/custom-crafting.md">Custom Crafting</a>.
   </p>
 
   <strong>Click any blue topic to open its full guide.</strong>
